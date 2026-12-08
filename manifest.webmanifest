@@ -1,0 +1,1 @@
+{"name": "مطبخ الفاروق", "short_name": "مطبخ الفاروق", "description": "العب طباخاً وأوصل أطباق الأمة", "start_url": "./", "scope": "./", "display": "standalone", "orientation": "landscape", "background_color": "#1B120B", "theme_color": "#1B120B", "lang": "ar", "dir": "rtl", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}]}
